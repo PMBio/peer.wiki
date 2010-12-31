@@ -1,3 +1,5 @@
+* [[What is PEER]]
+* [[Projects and publications that use PEER]]
+* [[FAQ]]
 
-* What is peer [[What is PEER]]
 
