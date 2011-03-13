@@ -15,5 +15,6 @@ This project offers an efficient and versatile C++ implementation of the underly
 * [[Documentation]]
 * [[FAQ]]
 * [[Download]]
+* [[Contact]]
 
 
