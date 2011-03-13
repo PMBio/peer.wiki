@@ -5,7 +5,10 @@ Examples include:
 
  [[ A map of human genome variation from population-scale sequencing (Nature, Oct. 2010) | http://www.nature.com/nature/journal/v467/n7319/full/nature09534.html]]
 
-* [[MuTHER (Multiple Tissue Human Expression Resource) | http://www.muther.ac.uk]]  [[The Architecture of Gene Regulatory Variation across Multiple Human Tissues: The MuTHER Study (PLoS Genetics, Jan. 2011) | http://www.plosgenetics.org/article/info:doi/10.1371/journal.pgen.1002003]]
+* [[MuTHER (Multiple Tissue Human Expression Resource) | http://www.muther.ac.uk]]  
+
+[[The Architecture of Gene Regulatory Variation across Multiple Human Tissues: The MuTHER Study (PLoS Genetics, Jan. 2011) | http://www.plosgenetics.org/article/info:doi/10.1371/journal.pgen.1002003]]
+
 * HapMap 3 (forthcoming)
 
 Using PEER for your own work? 
