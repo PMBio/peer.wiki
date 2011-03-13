@@ -9,8 +9,10 @@ The algorithms implemented in peer have been described in the following publicat
 This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python.
 
 ##Links## 
+
 * [[What is PEER]]
 * [[Projects and publications that use PEER]]
+* [[Documentation]]
 * [[FAQ]]
 * [[Download]]
 
