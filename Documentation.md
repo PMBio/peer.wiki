@@ -3,8 +3,8 @@ Examples how to use PEER are provided for each respective interface, including P
 
 ##PEER functions##
 
-* Class VBFA
+#Class VBFA#
 
-** test
+* test
 
-** test2
+* test2
