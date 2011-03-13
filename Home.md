@@ -1,22 +1,33 @@
 ##What is PEER##
-PEER is a collection of Bayesian approaches to infer hidden determinants from gene expression profiles.
-Essentially, PEER provides efficient implementations of Bayesian factor analysis methods. 
-The algorithms implemented in peer have been described in the following publications
+PEER is a collection of Bayesian approaches to infer hidden determinants and their effects from gene expression profiles using factor analysis methods. Applications of PEER have 
+
+* detected batch effects and experimental confounders
+* increased the number of expression QTL findings by threefold
+* allowed inference of intermediate cellular traits, such as transcription factor or pathway activations
+
+The PEER model, inference, and applications are described in
 
 * [[A Bayesian framework to account for complex non-genetic factors in gene expression levels greatly increases power in eQTL studies. (PLoS Computational Biology, May 2010) | http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1000770]]
 * [[Joint Genetic Analysis of Gene Expression Data with Inferred Cellular Phenotypes. (PLoS Genetics, January 2011) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1001276 ]]
 
-This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python.
+This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, take a look at the [[getting started tutorial | tutorial]].
 
 ##Who is behind PEER##
+
+* Oliver Stegle
+* Matias Piipari
+* Leopold Parts
+
+PEER was originally developed in research groups of [John Winn](http://www.johnwinn.org) at [Microsoft Research, Cambridge](http://research.microsoft.com/en-us/labs/cambridge/), and [Richard Durbin](http://www.sanger.ac.uk/research/faculty/rdurbin/) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk).
 
 ##Links##
 
 * [[What is PEER]]
-* [[Projects and publications that use PEER]]
-* [[Documentation]]
-* [[FAQ]]
 * [[Download]]
+* [[Getting started | tutorial]]
+* [[FAQ]]
+* [[Documentation]]
+* [[Projects and publications that use PEER]]
 * [[Contact]]
 
 
