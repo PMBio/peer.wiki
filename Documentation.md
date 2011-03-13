@@ -1,7 +1,12 @@
 ##Example usage##
-Examples how to use PEER are provided for each respective interface, including Python and R.
+Examples how to use PEER are provided for each respective interface, including Python and R can be found int he folder examples. 
 
-##PEER functions##
+
+##PEER command line interface##
+
+
+
+##PEER API interface##
 
 #Class VBFA#
 
