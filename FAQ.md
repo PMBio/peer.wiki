@@ -5,4 +5,4 @@ PEER can be freely used by other people as long as the source of PEER is adequat
 
 * Download and install
 
-Please enquire our dedicated install and download section [[download]]
+Please see our dedicated [[install and download section | download]]
