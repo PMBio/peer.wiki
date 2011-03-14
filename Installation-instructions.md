@@ -1,28 +1,33 @@
 ## Dependencies ##
 
+PEER depends on a small number of freely downloadable pieces of software:
+
 * cmake (http://www.cmake.org/)
 * optional (R/python API)
 * SWIG
 * python/numpy
 * R
 
-## Instructions ##
+## Installing ##
 
 The PEER installation tree is based on cmake.
 
 1. Create a target directory for the build tree
+
 `mkdir build`
 
 2. go to the build directory and call cmake
+
 `cd build
 cmake ./..`
 
 3. Make and install PEER
+
 `make 
 make install`
 
 
-##Troubleshooting and further details##
+## Troubleshooting and further details ##
 
 * Installing peer binaries:
 If make is called with the "install" flag; the standard behviour is to install a peer binary and the peer C++     library to the system-wide targets.
@@ -33,5 +38,5 @@ The python module is not affected by `CMAKE_INSTALL_PREFIX`. Instead, cmake trie
 You can specify your own python binary by editing `CMakeLists.txt`.
 The python interface requires a recent numpy version.
 
-*R module
+* R module
 TODO: Matias
