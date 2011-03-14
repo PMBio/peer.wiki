@@ -15,12 +15,10 @@ The PEER installation tree is based on cmake.
 1. Create a target directory for the build tree
 
 `mkdir build`
-
 2. go to the build directory and call cmake
 
 `cd build
 cmake ./..`
-
 3. Make and install PEER
 
 `make `
@@ -30,7 +28,5 @@ cmake ./..`
 ## Troubleshooting and further details ##
 
 * Installing peer binaries. If `make` is called with the `install` flag, the standard behaviour is to install a peer binary and the peer C++ library to the system-wide targets. Use `cmake ./.. -DCMAKE_INSTALL_PREFIX=~/my_software/peer` or equivalent to specify your own build target.
-
 * Python module. The python module is not affected by `CMAKE_INSTALL_PREFIX`. Instead, cmake tries to build the python module and installs it using the python version which is in the path when using the command `python`. You can specify your own python binary by editing `CMakeLists.txt`. The python interface requires a recent numpy version.
-
 * R module. TODO: Matias
