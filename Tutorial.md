@@ -44,6 +44,13 @@ specified with the `-c` flag.
 
 `> peer -f expression.csv -c covariates.csv`
 
+The covariates file should be in csv or tab format, and have N rows and
+C columns, where N matches the number of samples in the expression file.
+
+By default, PEER includes a covariate for the mean (a vector of ones). 
+If you do not want this behaviour, you can switch it off with the 
+`--no_mean_covariate` flag.
+
 ### 4. Inference parameters ###
 
 As default, PEER iterates through updates of every variable 100
