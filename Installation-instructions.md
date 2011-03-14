@@ -18,11 +18,13 @@ To install PEER, first create a target directory for the build tree
 Then go to the build directory and call cmake
 
 `cd build`
+
 `cmake ./..`
 
 Finally, compile and install PEER
 
 `make `
+
 `make install`
 
 
