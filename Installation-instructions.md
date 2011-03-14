@@ -13,14 +13,13 @@ PEER depends on a small number of freely downloadable pieces of software:
 The PEER installation tree is based on cmake.
 
 1. Create a target directory for the build tree
-
 `mkdir build`
-2. go to the build directory and call cmake
 
+2. go to the build directory and call cmake
 `cd build
 cmake ./..`
-3. Make and install PEER
 
+3. Make and install PEER
 `make `
 `make install`
 
