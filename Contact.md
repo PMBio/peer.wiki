@@ -1,12 +1,8 @@
-PEER is currently developed and maintained by
-
-...
-
-Currently, the development team of PEER includes
+PEER is developed and maintained by
 
 * Oliver Stegle 
 
-Max Planack Institutes Tuebingen, Germany
+Max Planck Institutes Tuebingen, Germany
 url: [[http://www.stegle.info||www]]
 email: oliver.stegle@tuebingen.mpg.de
 
@@ -14,3 +10,6 @@ email: oliver.stegle@tuebingen.mpg.de
 
 matias.piipari@gmail.com
 
+* Leopold Parts
+
+firstname point lastname at google.
