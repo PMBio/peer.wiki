@@ -82,18 +82,13 @@ distributed, you can specify the a and b parameters of both:
 
 
 ## PYTHON interface ##
-"""
-PEER python API usage example
-Fosir a complete documentatio please see
-https://github.com/PMBio/peer/wiki/
-"""
+PEER offers an easy API interface to the core functions form PYTHON.
+Below the same functionality from the standalone tool is mirrored from PYTHON:
 
-import sys
-import scipy as SP
-import peer
+       import sys
+       import scipy as SP
+       import peer
 
-
-if __name__ == '__main__':
         #1. load expression dataset
         Y = SP.loadtxt('expression.csv')
 
