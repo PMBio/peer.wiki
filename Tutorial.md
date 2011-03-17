@@ -1,5 +1,10 @@
 ## How to use PEER ##
 
+Peer can be either used as standalone tool or using one of it's interfaces (currently R and Python).
+Below you can find a brief introduction to either one of these ways to get started with PEER.
+
+## Standalone tool ##
+
 ### 1. Basic application ###
 
 As a minimum, PEER requires an expression matrix in csv
@@ -73,3 +78,60 @@ distributions can also be changed. As these are both gamma
 distributed, you can specify the a and b parameters of both:
 
 `> peer -f expression.csv --e_pa=1.0 --e_pb=0.01 --a_pa=10.0 --a_pb=100`
+
+
+
+## PYTHON interface ##
+"""
+PEER python API usage example
+Fosir a complete documentatio please see
+https://github.com/PMBio/peer/wiki/
+"""
+
+import sys
+import scipy as SP
+import peer
+
+
+if __name__ == '__main__':
+        #1. load expression dataset
+        Y = SP.loadtxt('expression.csv')
+
+        #2. run PEER
+        #use up to 20 factors
+        Kinf = 20
+        #maximum number of iterations
+        Nmax_iterations = 100
+
+        vb = peer.VBFA()
+        #set data and parameters
+        #number of factor for learning
+        vb.setNk(Kinf)
+        #fit mean effect ?
+        vb.setAdd_mean(False)
+        vb.setPhenoMean(Y)
+        #set prior settings
+        #(these are the default settings of PEER)
+        vb.setPriorAlpha(0.001,0.1);
+        vb.setPriorEps(0.1,10);
+        vb.setNmax_iterations(Nmax_iterations)
+        vb.update()
+
+        #investigate inferance results
+        #factors:
+        X = vb.getX()
+        #weights:
+        W = vb.getW()
+        #ARD parameters
+        Alpha = vb.getAlpha()
+
+        #get corrected dataset:
+        Yc = vb.getResiduals()
+
+        #3. plotting (requires matplotlib)
+        if 1:
+                import pylab as PL
+                #plot relevance of factors:
+                PL.figure(1)
+                PL.plot(1/Alpha)
+
