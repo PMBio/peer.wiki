@@ -44,7 +44,9 @@ To build the R package, you need to pass an additional argument to CMake: `-DBUI
 
 `make install`
 
-## Building on OS X ##
+* NOTE! * You need SWIG 2.0 or later to build the R package, building will fail with versions 1.x. At the time of writing SWIG 1.x is still the one made available by default on many Linux distributions, so be sure to check the version before building.
+
+## Building peer on OS X ##
 
 By default, peer is not built as an universal binary on OS X. This can be easily changed by adding the following configuration parameter to CMake: `-DBUILD_UNIVERSAL=1`. This will cause peer to be built as an Intel 32/64 bit binary. For more control over the included architectures, edit the top-level CMakeLists.txt file in the project.
 
