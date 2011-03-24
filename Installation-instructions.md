@@ -6,7 +6,7 @@ PEER depends on a small number of freely downloadable pieces of software:
  * [[R 2.10 or later | http://cran.r-project.org/]] (optional: needed for building the R package)
  * [[Python 2.5 or later | http://www.python.org/]] (optional: needed for building the Python package)
  * [[scipy | http://www.scipy.org/]]
- * [[http://numpy.scipy.org/ | numpy]]
+ * [[numpy | http://numpy.scipy.org/]]
  * [[SWIG 2.0 or later | http://www.swig.org/]]
 
 ## Installing ##
