@@ -46,7 +46,7 @@ To build the R package, you need to pass an additional argument to CMake: `-DBUI
 
 ## Building on OS X ##
 
-By default, peer is not built as an universal binary on OS X. If you want, you can however easily change this by adding the configuration parameter: `-DBUILD_UNIVERSAL=1`. This builds an Intel 32/64 bit binary. For more control over the included architectures, edit the top-level CMakeLists.txt file in the project.
+By default, peer is not built as an universal binary on OS X. This can be easily changed by adding the following configuration parameter to CMake: `-DBUILD_UNIVERSAL=1`. This will cause peer to be built as an Intel 32/64 bit binary. For more control over the included architectures, edit the top-level CMakeLists.txt file in the project.
 
 ## Troubleshooting and further details ##
 
