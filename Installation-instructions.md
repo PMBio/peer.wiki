@@ -28,6 +28,8 @@ Finally, compile and install PEER
 
 `make install`
 
+## Building the R package ##
+
 To build the R package, you need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
 
 `mkdir build`
