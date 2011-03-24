@@ -9,7 +9,7 @@ PEER depends on a small number of freely downloadable pieces of software:
  * [[numpy | http://numpy.scipy.org/]]
  * [[SWIG 2.0 or later | http://www.swig.org/]]
 
-## Installing ##
+## Building and installing ##
 
 The PEER installation tree is based on cmake.
 To install PEER, first create a target directory for the build tree
