@@ -28,8 +28,14 @@ Finally, compile and install PEER
 
 `make install`
 
-The peer R package is not build when the default settings are used. To build the R package, you 
+To build the R package, you need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
 
+`mkdir build`
+`cd build`
+`cmake ./..`
+`cmake -DBUILD_R_PACKAGE=1./..`
+`make `
+`make install`
 
 ## Troubleshooting and further details ##
 
