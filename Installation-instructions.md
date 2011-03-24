@@ -44,7 +44,7 @@ To build the R package, you need to pass an additional argument to CMake: `-DBUI
 
 `make install`
 
-* NOTE! * You need SWIG 2.0 or later to build the R package, building will fail with versions 1.x. At the time of writing SWIG 1.x is still the one made available by default on many Linux distributions, so be sure to check the version before building.
+**NOTE!** You need SWIG 2.0 or later to build the R package, building will fail with versions 1.x. At the time of writing SWIG 1.x is still the one made available by default on many Linux distributions, so be sure to check the version before building.
 
 ## Building peer on OS X ##
 
