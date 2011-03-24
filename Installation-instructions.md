@@ -36,7 +36,7 @@ To build the R package, you need to pass an additional argument to CMake: `-DBUI
 
 `cmake ./..`
 
-`cmake -DBUILD_R_PACKAGE=1./..`
+`cmake -DBUILD_R_PACKAGE=1 ./..`
 
 `make `
 
