@@ -3,8 +3,9 @@ PEER is developed and maintained by
 * Oliver Stegle 
 
 Max Planck Institutes Tuebingen, Germany
+
 url: [[http://www.stegle.info||www]]
-email: oliver.stegle@tuebingen.mpg.de
+email: firstname point lastname at tuebingen.mpg.de.
 
 * Matias Piipari
 
