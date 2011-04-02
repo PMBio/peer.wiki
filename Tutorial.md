@@ -94,16 +94,18 @@ of the parameters.
 
 First, load the peer library:
 
-`library(peer)`
+```R
+> library(peer)
+```
 
 If there are any errors, please see the [installation page](Installation-instructions) or [FAQ](FAQ).
 You will need data to analyse - we will use the data from the examples directory:
 
-`> expr = read.csv('examples/expression.csv', header=FALSE)`
-
-`> dim(expr)`
-
-`[1] 200 100`
+```R
+> expr = read.csv('examples/expression.csv', header=FALSE)
+> dim(expr)
+ [1] 200 100
+```
 
 
 The data matrix is
@@ -112,19 +114,47 @@ samples, and G is the number of genes.
 
 Now we can create the model object, 
 
-`model = VBFA()`
+```R
+> model = VBFA()
+```
 
 set the observed data,
 
-`VBFA_setPhenoMean(model,as.matrix(expr))`
+```R
+> VBFA_setPhenoMean(model,as.matrix(expr))
+NULL
+```
 
-say we want to infer K=10 hidden confounders,
+(NULL response means no error here), say we want to infer K=10 hidden confounders,
 
-`VBFA_setNk(model,10)`
+```R
+> VBFA_setNk(model,10)
+NULL
+```
 
 and perform the inference.
 
-`VBFA_update(model)`
+```R
+> VBFA_update(model)
+XX 200/100 -- 200/100
+        iteration 0/1000
+        iteration 1/1000
+        iteration 2/1000
+        iteration 3/1000
+        iteration 4/1000
+        iteration 5/1000
+        iteration 6/1000
+        iteration 7/1000
+        iteration 8/1000
+        iteration 9/1000
+        iteration 10/1000
+        iteration 11/1000
+        iteration 12/1000
+        iteration 13/1000
+        iteration 14/1000
+Converged (var(residuals)) after 14 iterations
+NULL
+```
 
 The result is the model object with posterior distributions of the variables.
 
@@ -133,13 +163,12 @@ The result is the model object with posterior distributions of the variables.
 You can get the posterior mean of the inferred confounders (NxK matrix), their weights (GxK matrix),
 precision (inverse variance) of the weights (Kx1 matrix), and the residual dataset (NxG matrix):
 
-`> factors = VBFA_getX(model)`
-
-`> weights = VBFA_getW(model)`
-
-`> precision = VBFA_getAlpha(model)`
-
-`> residuals = VBFA_getResiduals(model)`
+```R
+> factors = VBFA_getX(model)
+> weights = VBFA_getW(model)
+> precision = VBFA_getAlpha(model)
+> residuals = VBFA_getResiduals(model)
+```
 
 ### 3. Including covariates ###
 
@@ -147,26 +176,34 @@ If there are measured experimental variables that may contribute to
 variability in the data, they can be included in the inference. The C observed covariates are assumed 
 to be in a NxC matrix:
 
-`VBFA_setCovariates(model, covs)`
+```R
+> VBFA_setCovariates(model, as.matrix(covs))
+NULL
+```
 
 This sets the first C factors to be fixed to the observed covariates, and extends the hidden
-factor matrix X to have additional C columns.
+factor matrix X to have additional C columns. Remember to cast the covariates as a matrix!
 
 ### 4. Inference parameters ###
 
 As default, PEER iterates through updates of every variable 100
 times. To set it to say, 1000, use
 
-`VBFA_setNmax_iterations(model, 1000)`
+```R
+> VBFA_setNmax_iterations(model, 1000)
+NULL
+```
 
 PEER finishes if the increase in lower bound on the model evidence
 ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
-`VBFA_setBoundTolerance(model, 1)`
-
-`VBFA_setVarTolerance(model, 0.1)`
-
+```R
+> VBFA_setBoundTolerance(model, 1)
+NULL
+> VBFA_setVarTolerance(model, 0.1)
+NULL
+```
 
 In general you can keep the bound tolerance fairly high, but should
 keep the variation tolerance quite low compared to the variance of the
@@ -176,9 +213,12 @@ Finally, the prior parameters on the noise and weight precision
 distributions can also be changed. As these are both gamma
 distributed, you can specify the a and b parameters of both:
 
-`VBFA_setPriorAlpha(model,0.001,0.1)`
-
-`VBFA_setPriorEps(model,0.1,10.)`
+```R
+> VBFA_setPriorAlpha(model,0.001,0.1)
+NULL
+> VBFA_setPriorEps(model,0.1,10.)
+NULL
+```
 
 PEER uses uninformative priors on weight precision and noise precision by default
 (Alpha a = 0.001, Alpha b = 0.1, Eps a = 0.1, Eps b = 10)
