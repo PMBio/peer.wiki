@@ -174,6 +174,14 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 > 
 ```
 
+Note that the weights and factors have 11 components - PEER automatically includes a factor for mean expression.
+If you do not want this behaviour, use
+
+```R
+> VBFA_setAdd_mean(model, FALSE)
+NULL
+```
+
 ### 3. Including covariates ###
 
 If there are measured experimental variables that may contribute to
