@@ -123,6 +123,8 @@ set the observed data,
 ```R
 > VBFA_setPhenoMean(model,as.matrix(expr))
 NULL
+> dim(VBFA_getPhenoMean(model))
+[1] 200 100
 ```
 
 (NULL response means no error here), say we want to infer K=10 hidden confounders,
@@ -130,6 +132,8 @@ NULL
 ```R
 > VBFA_setNk(model,10)
 NULL
+> VBFA_getNk(model)
+[1] 10
 ```
 
 and perform the inference.
@@ -140,21 +144,11 @@ XX 200/100 -- 200/100
         iteration 0/1000
         iteration 1/1000
         iteration 2/1000
-        iteration 3/1000
-        iteration 4/1000
-        iteration 5/1000
-        iteration 6/1000
-        iteration 7/1000
-        iteration 8/1000
-        iteration 9/1000
-        iteration 10/1000
-        iteration 11/1000
-        iteration 12/1000
-        iteration 13/1000
-        iteration 14/1000
-Converged (var(residuals)) after 14 iterations
-NULL
-```
+...
+        iteration 112/1000
+        iteration 113/1000
+Converged (var(residuals)) after 113 iterations
+NULL```
 
 The result is the model object with posterior distributions of the variables.
 
@@ -165,9 +159,18 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 
 ```R
 > factors = VBFA_getX(model)
+> dim(factors)
+[1] 200 11
 > weights = VBFA_getW(model)
+> dim(weights)
+[1] 100  11
 > precision = VBFA_getAlpha(model)
+> dim(precision)
+[1] 11  1
 > residuals = VBFA_getResiduals(model)
+> dim(residuals)
+[1] 200 100
+> 
 ```
 
 ### 3. Including covariates ###
@@ -186,11 +189,11 @@ factor matrix X to have additional C columns. Remember to cast the covariates as
 
 ### 4. Inference parameters ###
 
-As default, PEER iterates through updates of every variable 100
-times. To set it to say, 1000, use
+As default, PEER iterates through updates of every variable 1000
+times. To set it to say, 100, use
 
 ```R
-> VBFA_setNmax_iterations(model, 1000)
+> VBFA_setNmax_iterations(model, 100)
 NULL
 ```
 
