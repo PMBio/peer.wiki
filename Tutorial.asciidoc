@@ -3,9 +3,6 @@
 Peer can be either used as standalone tool or using one of it's interfaces (currently R and Python).
 Below you can find a brief introduction to either one of these ways to get started with PEER.
 
-[Standalone tool][Standalone tool]
-[R interface][R interface]
-[Python interface][Python interface]
 
 ## Standalone tool ##
 
@@ -20,7 +17,8 @@ confounders is
 
 `> peer -f expression.csv -n 10`
 
-PEER can read comma-separated (.csv) or tab separated (.tab) files. If
+PEER can read comma-separated (.csv) or tab separated (.tab) files, and
+assumes single space separation if the extension is not .csv or .tab. If
 the expression data file has a header row, you have to give
 `--has_header` switch on the command line.
 
@@ -171,7 +169,7 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 > residuals = VBFA_getResiduals(model)
 > dim(residuals)
 [1] 200 100
-> 
+> plot(precision)
 ```
 
 Note that the weights and factors have 11 components - PEER automatically includes a factor for mean expression.
@@ -235,7 +233,8 @@ NULL
 PEER uses uninformative priors on weight precision and noise precision by default
 (Alpha a = 0.001, Alpha b = 0.1, Eps a = 0.1, Eps b = 10)
 
-## PYTHON interface ##
+## Python interface ##
+
 PEER offers an easy API interface to the core functions form PYTHON.
 Below the same functionality from the standalone tool is mirrored from PYTHON:
 
