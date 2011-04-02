@@ -3,6 +3,10 @@
 Peer can be either used as standalone tool or using one of it's interfaces (currently R and Python).
 Below you can find a brief introduction to either one of these ways to get started with PEER.
 
+[Standalone tool][Standalone tool]
+[R interface][R interface]
+[Python interface][Python interface]
+
 ## Standalone tool ##
 
 ### 1. Basic application ###
@@ -80,6 +84,104 @@ distributed, you can specify the a and b parameters of both:
 `> peer -f expression.csv --e_pa=1.0 --e_pb=0.01 --a_pa=10.0 --a_pb=100`
 
 
+## R interface ##
+
+### 1. Basic application ###
+
+Applying PEER in R amounts to creating the model and setting its parameters,
+followed by inference. The model object will then hold the posterior distributions
+of the parameters.
+
+First, load the peer library:
+
+`library(peer)`
+
+If there are any errors, please see the [installation page](Installation-instructions) or [FAQ](FAQ).
+You will need data to analyse - we will use the data from the examples directory:
+
+`> expr = read.csv('examples/expression.csv', header=FALSE)`
+
+`> dim(expr)`
+
+`[1] 200 100`
+
+
+The data matrix is
+assumed to have N rows and G columns, where N is the number of
+samples, and G is the number of genes. 
+
+Now we can create the model object, 
+
+`model = VBFA()`
+
+set the observed data,
+
+`VBFA_setPhenoMean(model,as.matrix(expr))`
+
+say we want to infer K=10 hidden confounders,
+
+`VBFA_setNk(model,10)`
+
+and perform the inference.
+
+`VBFA_update(model)`
+
+The result is the model object with posterior distributions of the variables.
+
+### 2. Observing output ###
+
+You can get the posterior mean of the inferred confounders (NxK matrix), their weights (GxK matrix),
+precision (inverse variance) of the weights (Kx1 matrix), and the residual dataset (NxG matrix):
+
+`> factors = VBFA_getX(model)`
+
+`> weights = VBFA_getW(model)`
+
+`> precision = VBFA_getAlpha(model)`
+
+`> residuals = VBFA_getResiduals(model)`
+
+### 3. Including covariates ###
+
+If there are measured experimental variables that may contribute to
+variability in the data, they can be included in the inference. The C observed covariates are assumed 
+to be in a NxC matrix:
+
+`VBFA_setCovariates(model, covs)`
+
+This sets the first C factors to be fixed to the observed covariates, and extends the hidden
+factor matrix X to have additional C columns.
+
+### 4. Inference parameters ###
+
+As default, PEER iterates through updates of every variable 100
+times. To set it to say, 1000, use
+
+`VBFA_setNmax_iterations(model, 1000)`
+
+PEER finishes if the increase in lower bound on the model evidence
+ceases to change, or the variance of the residuals has stabilised. The
+limiting values (tolerances) can be specified as
+
+`VBFA_setBoundTolerance(model, 1)`
+
+`VBFA_setVarTolerance(model, 0.1)`
+
+
+In general you can keep the bound tolerance fairly high, but should
+keep the variation tolerance quite low compared to the variance of the
+expression matrix. If unsure, use the default values (bound=0.001, variance=0.00001).
+
+Finally, the prior parameters on the noise and weight precision
+distributions can also be changed. As these are both gamma
+distributed, you can specify the a and b parameters of both:
+
+`VBFA_setPriorAlpha(model,0.001,0.1)`
+
+`VBFA_setPriorEps(model,0.1,10.)`
+
+PEER uses uninformative priors on weight precision and noise precision by default
+(Alpha a = 0.001, Alpha b = 0.1, Eps a = 0.1, Eps b = 10)
 
 ## PYTHON interface ##
 PEER offers an easy API interface to the core functions form PYTHON.
