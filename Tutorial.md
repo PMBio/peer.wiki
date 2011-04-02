@@ -148,7 +148,8 @@ XX 200/100 -- 200/100
         iteration 112/1000
         iteration 113/1000
 Converged (var(residuals)) after 113 iterations
-NULL```
+NULL
+```
 
 The result is the model object with posterior distributions of the variables.
 
