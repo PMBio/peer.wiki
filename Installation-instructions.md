@@ -28,6 +28,17 @@ Finally, compile and install PEER
 
 `make install`
 
+## Installing pre-built R packages ##
+
+We have prepared prebuilt PEER R packages for some common platforms. The
+
+* [[64-bit Mac OS X || http://www.stegle.info/software/PEER/peer_osx_64_1.0.tgz]]
+* [[32-bit Mac OS X || http://www.stegle.info/software/PEER/peer_osx_32_1.0.tgz]]
+* [[64-bit Linux || http://www.stegle.info/software/PEER/peer_linux_64_1.0.tgz]]
+* [[32-bit Linux || http://www.stegle.info/software/PEER/peer_linux_32_1.0.tgz]]
+
+To install the PEER R package using one of the above binary packages, simply download the package for the correct platform, for instance peer_osx_64_1.0.tgz, then run `R CMD INSTALL peer_osx_64_1.0.tgz`.
+
 ## Building the R package ##
 
 To build the R package, you need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
