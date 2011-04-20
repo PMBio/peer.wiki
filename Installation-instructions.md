@@ -9,11 +9,15 @@ PEER depends on a small number of freely downloadable pieces of software:
  * [[numpy | http://numpy.scipy.org/]]
  * [[SWIG 2.0 or later | http://www.swig.org/]]
 
-## Building and installing ##
+## Building PEER ##
 
-The PEER installation tree is based on cmake.
-To install PEER, first create a target directory for the build tree
+PEER is built using the [[CMake | http://www.cmake.org/]] build system. To build and install PEER from source, first pull it from our git source code repository:
 
+git clone git@github.com:PMBio/peer.git
+
+Then create a target directory for the build:
+
+`cd peer`
 `mkdir build`
 
 Then go to the build directory and call CMake
@@ -28,14 +32,14 @@ Finally, compile and install PEER
 
 `make install`
 
-## Installing pre-built R packages ##
+## Installing the PEER R package from a pre-built package ##
 
-We have prepared prebuilt PEER R packages for some common platforms. The
+We have prepared prebuilt PEER R packages for several common platforms:
 
-* [[64-bit Mac OS X || http://www.stegle.info/software/PEER/peer_osx_64_1.0.tgz]]
-* [[32-bit Mac OS X || http://www.stegle.info/software/PEER/peer_osx_32_1.0.tgz]]
-* [[64-bit Linux || http://www.stegle.info/software/PEER/peer_linux_64_1.0.tgz]]
-* [[32-bit Linux || http://www.stegle.info/software/PEER/peer_linux_32_1.0.tgz]]
+* [[64-bit Mac OS X | http://www.stegle.info/software/PEER/peer_osx_64_1.0.tgz]]
+* [[32-bit Mac OS X | http://www.stegle.info/software/PEER/peer_osx_32_1.0.tgz]]
+* [[64-bit Linux | http://www.stegle.info/software/PEER/peer_linux_64_1.0.tgz]]
+* [[32-bit Linux | http://www.stegle.info/software/PEER/peer_linux_32_1.0.tgz]]
 
 To install the PEER R package using one of the above binary packages, simply download the package for the correct platform, for instance peer_osx_64_1.0.tgz, then run `R CMD INSTALL peer_osx_64_1.0.tgz`.
 
