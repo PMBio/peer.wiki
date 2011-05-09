@@ -37,7 +37,7 @@ Finally, compile and install PEER
 We have prepared prebuilt PEER R packages for some common platforms:
 
 * [[64-bit Intel, Mac OS X | http://www.stegle.info/software/PEER/peer_1.0_R_osx_64i.tgz]]
-* [[64-bit Intel, Linux | http://www.stegle.info/software/PEER/peer_1.0_R_osx_64i.tgz]]
+* [[64-bit Intel, Linux | http://www.stegle.info/software/PEER/peer_1.0_R_x86_64-pc-linux-gnu.tar.gz]]
 
 To install the PEER R package using one of the above binary packages, simply download the package for the correct platform, for instance peer_osx_64_1.0.tgz, then run `R CMD INSTALL peer_osx_64_1.0.tgz`.
 
