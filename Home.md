@@ -24,7 +24,6 @@ PEER was originally developed in research groups of [John Winn](http://www.johnw
 
 ##Links##
 
-* [[Download]]
 * [[Installation instructions]]
 * [[Getting started | tutorial]]
 * [[FAQ]]
