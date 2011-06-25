@@ -5,8 +5,8 @@ PEER depends on a small number of freely downloadable pieces of software:
  * [[CMake 2.8 or later | http://www.cmake.org/]]
  * [[R 2.10 or later | http://cran.r-project.org/]] (optional: needed for building the R package)
  * [[Python 2.5 or later | http://www.python.org/]] (optional: needed for building the Python package)
- * [[scipy | http://www.scipy.org/]]
- * [[numpy | http://numpy.scipy.org/]]
+ * [[scipy | http://www.scipy.org/]] (optional: needed for the Python package)
+ * [[numpy | http://numpy.scipy.org/]] (optional: needed for the Python package)
  * [[SWIG 2.0 or later | http://www.swig.org/]]
 
 ## Building PEER ##
@@ -67,4 +67,17 @@ By default, peer is not built as an universal binary on OS X. This can be easily
 
 * Installing peer binaries. If `make` is called with the `install` flag, the standard behaviour is to install a peer binary and the peer C++ library to the system-wide targets. Use `cmake ./.. -DCMAKE_INSTALL_PREFIX=~/my_software/peer` or equivalent to specify your own build target.
 * Python module. The python module is not affected by `CMAKE_INSTALL_PREFIX`. Instead, cmake tries to build the python module and installs it using the python version which is in the path when using the command `python`. You can specify your own python binary by editing `CMakeLists.txt`. The python interface requires a recent numpy version.
-* R module. TODO: Matias
+* R module. If you receive the error
+
+`build/R/peerR_wrap.cxx: In function ‘RCallbackFunctionData* R_SWIG_pushCallbackFunctionData(SEXPREC*, SEXPREC*)’:`
+
+`build/R/peerR_wrap.cxx:759: error: ‘calloc’ was not declared in this scope`
+
+`build/R/peerR_wrap.cxx: In function ‘void R_SWIG_popCallbackFunctionData(int)’:`
+
+`build/R/peerR_wrap.cxx:800: error: ‘free’ was not declared in this scope`
+
+`...`
+
+check that you have an up-to-date version of Swig (at least 2.0 is required).
+TODO: Matias
