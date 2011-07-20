@@ -32,18 +32,19 @@ Finally, compile and install PEER
 
 `make install`
 
-## Installing the PEER R package from a pre-built package ##
+## Installing the PEER R package from a source package ##
 
-We have prepared prebuilt PEER R packages for some common platforms:
+We have prepared a public source release of PEER for R. 
+Compilation is handled by R and should work without problems for most users.
 
-* [[64-bit Intel, Mac OS X | http://www.stegle.info/software/PEER/peer_1.0_R_osx_64i.tgz]]
-* [[64-bit Intel, Linux | http://www.stegle.info/software/PEER/peer_1.0_R_x86_64-pc-linux-gnu.tar.gz]]
+* [[PEER 1.1 (R) source package, | https://github.com/downloads/PMBio/peer/cran_peer_source_1.1.tgz]]
 
-To install the PEER R package using one of the above binary packages, simply download the package for the correct platform, for instance peer_osx_64_1.0.tgz, then run `R CMD INSTALL peer_osx_64_1.0.tgz`.
+To install the PEER R package using one of the above binary packages, simply download the source package for the correct platform, for instance cran_peer_source_1.1.tgz, then run `R CMD INSTALL cran_peer_source_1.1.tgz`.
+In some cases it may be helpful to include the switch "--no-multiarch".
 
-## Building the R package ##
-
-To build the R package, you need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
+## Building the R package from the cloned repository##
+Although we do not recommend this, PEER can also be built form the cloned full repository. 
+You need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
 
 `mkdir build`
 
@@ -80,4 +81,3 @@ By default, peer is not built as an universal binary on OS X. This can be easily
 `...`
 
 check that you have an up-to-date version of Swig (at least 2.0 is required).
-TODO: Matias
