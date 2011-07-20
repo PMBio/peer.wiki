@@ -9,6 +9,19 @@ PEER depends on a small number of freely downloadable pieces of software:
  * [[numpy | http://numpy.scipy.org/]] (optional: needed for the Python package)
  * [[SWIG 2.0 or later | http://www.swig.org/]]
 
+
+## Installing the PEER R package from a source package ##
+For R users this is likely to be the preferred option.
+We have prepared a public source release of PEER for R. 
+Compilation is handled by R and should work without problems for most users.
+PEER will soon also be available via CRAN.
+
+* [[PEER 1.1 (R) source package, | https://github.com/downloads/PMBio/peer/cran_peer_source_1.1.tgz]]
+
+To install the PEER R package using one of the above binary packages, simply download the source package for the correct platform, for instance cran_peer_source_1.1.tgz, then run `R CMD INSTALL cran_peer_source_1.1.tgz`.
+In some cases it may be helpful to include the switch "--no-multiarch".
+
+
 ## Building PEER ##
 
 PEER is built using the [[CMake | http://www.cmake.org/]] build system. To build and install PEER from source, first pull it from our git source code repository:
@@ -32,15 +45,6 @@ Finally, compile and install PEER
 
 `make install`
 
-## Installing the PEER R package from a source package ##
-
-We have prepared a public source release of PEER for R. 
-Compilation is handled by R and should work without problems for most users.
-
-* [[PEER 1.1 (R) source package, | https://github.com/downloads/PMBio/peer/cran_peer_source_1.1.tgz]]
-
-To install the PEER R package using one of the above binary packages, simply download the source package for the correct platform, for instance cran_peer_source_1.1.tgz, then run `R CMD INSTALL cran_peer_source_1.1.tgz`.
-In some cases it may be helpful to include the switch "--no-multiarch".
 
 ## Building the R package from the cloned repository##
 Although we do not recommend this, PEER can also be built form the cloned full repository. 
