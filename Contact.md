@@ -14,4 +14,4 @@ matias.piipari@gmail.com
 
 * Leopold Parts
 
-firstname point lastname at google.
+firstname point lastname at gmail.com
