@@ -4,7 +4,7 @@ PEER is developed and maintained by
 
 Max Planck Institutes Tuebingen, Germany
 
-url: [[http://www.stegle.info||www]]
+url: [www.stegle.info](http://www.stegle.info)
 
 email: firstname point lastname at tuebingen.mpg.de.
 
