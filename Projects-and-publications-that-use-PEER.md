@@ -3,9 +3,9 @@ Examples include:
 
 * [[1000 Genomes project | http://www.1000genomes.org]] 
 
- [[ A map of human genome variation from population-scale sequencing (Nature, Oct. 2010) | http://www.nature.com/nature/journal/v467/n7319/full/nature09534.html]]
+     [[ A map of human genome variation from population-scale sequencing (Nature, Oct. 2010) | http://www.nature.com/nature/journal/v467/n7319/full/nature09534.html]]
 
-PEER was applied to find additional eQTLs in the 1000 Genomes pilot cohort.
+     PEER was applied to find additional eQTLs in the 1000 Genomes pilot cohort.
 
 * [[MuTHER (Multiple Tissue Human Expression Resource) | http://www.muther.ac.uk]]  
 
