@@ -10,8 +10,8 @@ email: firstname point lastname at tuebingen.mpg.de.
 
 * Matias Piipari
 
-matias.piipari@gmail.com
+email: matias.piipari@gmail.com
 
 * Leopold Parts
 
-firstname point lastname at gmail.com
+email: firstname point lastname at gmail.com
