@@ -56,7 +56,7 @@ C columns, where N matches the number of samples in the expression file.
 
 By default, PEER includes a covariate for the mean (a vector of ones). 
 If you do not want this behaviour, you can switch it off with the 
-`--no_mean_covariate` flag.
+`--keep_mean` flag.
 
 ### 4. Inference parameters ###
 
@@ -69,7 +69,7 @@ PEER finishes if the increase in lower bound on the model evidence
 ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
-`> peer -f expression.csv --bound_tolerance=0.1  --var_tolerance=0.00000001 `
+`> peer -f expression.csv --bound_tol 0.1  --var_tol 0.00000001 `
 
 In general you can keep the bound tolerance fairly high, but should
 keep the variation tolerance quite low compared to the variance of the
@@ -79,7 +79,7 @@ Finally, the prior parameters on the noise and weight precision
 distributions can also be changed. As these are both gamma
 distributed, you can specify the a and b parameters of both:
 
-`> peer -f expression.csv --e_pa=1.0 --e_pb=0.01 --a_pa=10.0 --a_pb=100`
+`> peer -f expression.csv --e_pa 1.0 --e_pb 0.01 --a_pa 10.0 --a_pb 100`
 
 
 ## R interface ##
@@ -113,31 +113,31 @@ samples, and G is the number of genes.
 Now we can create the model object, 
 
 ```R
-> model = VBFA()
+> model = PEER()
 ```
 
 set the observed data,
 
 ```R
-> VBFA_setPhenoMean(model,as.matrix(expr))
+> PEER_setPhenoMean(model,as.matrix(expr))
 NULL
-> dim(VBFA_getPhenoMean(model))
+> dim(PEER_getPhenoMean(model))
 [1] 200 100
 ```
 
 (NULL response means no error here), say we want to infer K=10 hidden confounders,
 
 ```R
-> VBFA_setNk(model,10)
+> PEER_setNk(model,10)
 NULL
-> VBFA_getNk(model)
+> PEER_getNk(model)
 [1] 10
 ```
 
 and perform the inference.
 
 ```R
-> VBFA_update(model)
+> PEER_update(model)
 XX 200/100 -- 200/100
         iteration 0/1000
         iteration 1/1000
@@ -157,16 +157,16 @@ You can get the posterior mean of the inferred confounders (NxK matrix), their w
 precision (inverse variance) of the weights (Kx1 matrix), and the residual dataset (NxG matrix):
 
 ```R
-> factors = VBFA_getX(model)
+> factors = PEER_getX(model)
 > dim(factors)
 [1] 200 11
-> weights = VBFA_getW(model)
+> weights = PEER_getW(model)
 > dim(weights)
 [1] 100  11
-> precision = VBFA_getAlpha(model)
+> precision = PEER_getAlpha(model)
 > dim(precision)
 [1] 11  1
-> residuals = VBFA_getResiduals(model)
+> residuals = PEER_getResiduals(model)
 > dim(residuals)
 [1] 200 100
 > plot(precision)
@@ -176,7 +176,7 @@ Note that the weights and factors have 11 components - PEER automatically includ
 If you do not want this behaviour, use
 
 ```R
-> VBFA_setAdd_mean(model, FALSE)
+> PEER_setAdd_mean(model, FALSE)
 NULL
 ```
 
@@ -187,7 +187,7 @@ variability in the data, they can be included in the inference. The C observed c
 to be in a NxC matrix:
 
 ```R
-> VBFA_setCovariates(model, as.matrix(covs))
+> PEER_setCovariates(model, as.matrix(covs))
 NULL
 ```
 
@@ -200,7 +200,7 @@ As default, PEER iterates through updates of every variable 1000
 times. To set it to say, 100, use
 
 ```R
-> VBFA_setNmax_iterations(model, 100)
+> PEER_setNmax_iterations(model, 100)
 NULL
 ```
 
@@ -209,9 +209,9 @@ ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
 ```R
-> VBFA_setBoundTolerance(model, 1)
+> PEER_setBoundTolerance(model, 1)
 NULL
-> VBFA_setVarTolerance(model, 0.1)
+> PEER_setVarTolerance(model, 0.1)
 NULL
 ```
 
@@ -224,9 +224,9 @@ distributions can also be changed. As these are both gamma
 distributed, you can specify the a and b parameters of both:
 
 ```R
-> VBFA_setPriorAlpha(model,0.001,0.1)
+> PEER_setPriorAlpha(model,0.001,0.1)
 NULL
-> VBFA_setPriorEps(model,0.1,10.)
+> PEER_setPriorEps(model,0.1,10.)
 NULL
 ```
 
@@ -264,7 +264,7 @@ samples, and G is the number of genes.
 Now we can create the model object, 
 
 ```Python
->>> model = peer.VBFA()
+>>> model = peer.PEER()
 ```
 
 set the observed data,
