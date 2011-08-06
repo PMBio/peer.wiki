@@ -16,8 +16,8 @@ This project offers an efficient and versatile C++ implementation of the underly
 
 ##News##
 * 01/08/2011 Extended examples [[online|https://github.com/downloads/PMBio/peer/peer_examples.tar.gz]], showing how to use PEER on yeast eQTL datasets
-* 20/07/2011 Support for sparse factor analysis with prior information added
-* 05/07/2011 PEER can now also be installed as R source package (CRAN forthcoming)
+* 20/07/2011 PEER 1.1 release: PEER can now also be installed as R source package (CRAN forthcoming)
+* 14/07/2011 PEER 1.0 released: Support for sparse factor analysis with prior information added
 * 01/07/2011 Support for probe-specific measurement uncertainty added
 
 ##Links##
