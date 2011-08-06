@@ -21,7 +21,7 @@ We have prepared a public source release of PEER for R.
 Compilation is natively handled by R and should work without problems for most users. 
 PEER will soon also be available via CRAN.
 
-* [[PEER 1.1 (R) source package, | https://github.com/downloads/PMBio/peer/R_peer_source_1.2.tgz]]
+* [[PEER 1.2 (R) source package, | https://github.com/downloads/PMBio/peer/R_peer_source_1.2.tgz]]
 
 To install the PEER R package using one of the above binary packages, simply download the source package for the correct platform, for instance R_peer_source_1.2.tgz, then run `R CMD INSTALL R_peer_source_1.2.tgz`.
 In some cases it may be helpful to include the switch "--no-multiarch".
