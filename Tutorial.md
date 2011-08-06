@@ -181,6 +181,9 @@ To active mean factors, use
 NULL
 ```
 
+If running PEER using this setting, there will be 11 instead of 10 factors.
+
+
 
 ### 3. Including covariates ###
 
@@ -327,12 +330,13 @@ If you have pylab installed, you can for example
 >>> PL.show()
 ```
 
-Note that the weights and factors have 11 components - PEER automatically includes a factor for mean expression.
-If you do not want this behaviour, use
+PEER can automatically include an additional factor (covariate) to account for the mean expression. For most use cases, including the mean effect is likely to be a good choice. To active mean factors, use
 
 ```Python
->>> model.setAdd_mean(False)
+>>> model.setAdd_mean(True)
 ```
+
+If running PEER using this setting, there will be 11 instead of 10 factors.
 
 ### 3. Including covariates ###
 
