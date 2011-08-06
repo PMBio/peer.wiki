@@ -37,7 +37,7 @@ git clone git@github.com:PMBio/peer.git
 
 Alternatively, there are versioned source packages of PEER available for download:
 
- 
+* [[PEER 1.1 full source package, | https://github.com/downloads/PMBio/peer/peer_source_1.1.tgz]]
 
 Then create a target directory for the build:
 
