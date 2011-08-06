@@ -23,9 +23,8 @@ This project offers an efficient and versatile C++ implementation of the underly
 ##Links##
 
 * [[Installation instructions]]
-* [[Getting started | tutorial]]
+* [[Getting started & tutorial | tutorial]]
 * [[FAQ]]
-* [[Documentation]]
 * [[Projects and publications that use PEER]]
 * [[Contact]]
 
