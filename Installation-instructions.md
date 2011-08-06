@@ -2,15 +2,15 @@
 
 PEER depends on a small number of freely downloadable pieces of software.
 
-### Full source package installation only ###
- * [[CMake 2.8 or later | http://www.cmake.org/]]
- * [[SWIG 2.0 or later | http://www.swig.org/]]
-
-### For ###
+###For R package###
  * [[R 2.10 or later | http://cran.r-project.org/]] (optional: needed for building the R package)
- * [[Python 2.5 or later | http://www.python.org/]] (optional: needed for building the Python package)
+###For Python package#### 
+* [[Python 2.5 or later | http://www.python.org/]] (optional: needed for building the Python package)
  * [[scipy | http://www.scipy.org/]] (optional: needed for the Python package)
  * [[numpy | http://numpy.scipy.org/]] (optional: needed for the Python package)
+### For full source package installation ###
+ * [[CMake 2.8 or later | http://www.cmake.org/]]
+ * [[SWIG 2.0 or later | http://www.swig.org/]]
 
 
 ## Installing the PEER R package from a source package ##
