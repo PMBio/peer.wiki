@@ -15,7 +15,7 @@ and [[several other projects have successfully used PEER | Projects and publicat
 This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, download the source or binary versions, see the [[installation instructions | Installation instructions]], and take a look at the [[getting started tutorial | tutorial]].
 
 ##News##
-* 01/08/2011 Extended examples [[https://github.com/downloads/PMBio/peer/peer_examples.tar.gz||online]], showing how to use PEER on yeast eQTL datasets
+* 01/08/2011 Extended examples [[online|https://github.com/downloads/PMBio/peer/peer_examples.tar.gz]], showing how to use PEER on yeast eQTL datasets
 * 20/07/2011 Support for sparse factor analysis with prior information added
 * 05/07/2011 PEER can now also be installed as R source package (CRAN forthcoming)
 * 01/07/2011 Support for probe-specific measurement uncertainty added
