@@ -12,7 +12,7 @@ The PEER model, inference, and applications are described in
 
 and [[several other projects have successfully used PEER | Projects and publications that use PEER]].
 
-This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, [[download the source or binaries | Download]], see the [[installation instructions | Installation instructions]] if needed, and take a look at the [[getting started tutorial | tutorial]].
+This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, download the source or binary versions, see the [[installation instructions | Installation instructions]], and take a look at the [[getting started tutorial | tutorial]].
 
 ##Who is behind PEER##
 
