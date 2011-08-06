@@ -14,13 +14,11 @@ and [[several other projects have successfully used PEER | Projects and publicat
 
 This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, download the source or binary versions, see the [[installation instructions | Installation instructions]], and take a look at the [[getting started tutorial | tutorial]].
 
-##Who is behind PEER##
-
-* Oliver Stegle
-* Matias Piipari
-* Leopold Parts
-
-PEER was originally developed in research groups of [John Winn](http://www.johnwinn.org) at [Microsoft Research, Cambridge](http://research.microsoft.com/en-us/labs/cambridge/), and [Richard Durbin](http://www.sanger.ac.uk/research/faculty/rdurbin/) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk).
+##News##
+* 01/08/2011 Extended examples online, showing how to use PEER on yeast eQTL datasets
+* 20/07/2011 Support for sparse factor analysis with prior information added
+* 05/07/2011 PEER can now also be installed as R source package (CRAN forthcoming)
+* 01/07/2011 Support for probe-specific measurement uncertainty added
 
 ##Links##
 
@@ -31,5 +29,12 @@ PEER was originally developed in research groups of [John Winn](http://www.johnw
 * [[Projects and publications that use PEER]]
 * [[Contact]]
 
+##Who is behind PEER##
+
+* Oliver Stegle
+* Matias Piipari
+* Leopold Parts
+
+PEER was originally developed in research groups of [John Winn](http://www.johnwinn.org) at [Microsoft Research, Cambridge](http://research.microsoft.com/en-us/labs/cambridge/), and [Richard Durbin](http://www.sanger.ac.uk/research/faculty/rdurbin/) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk).
 
 
