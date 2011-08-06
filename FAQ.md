@@ -19,4 +19,10 @@ The details are described in these article
 * [[A Bayesian framework to account for complex non-genetic factors in gene expression levels greatly increases power in eQTL studies. (PLoS Computational Biology, May 2010) | http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1000770]]
 * [[Joint Genetic Analysis of Gene Expression Data with Inferred Cellular Phenotypes. (PLoS Genetics, January 2011) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1001276 ]]
 
+* How does PEER compare to other methods?
+
+We compared PEER to a number of alternatives in the primary publications. 
+SVA and ICE are widely used alternative to recover hidden determinants. Unique to PEER is the combination
+with prior knowledge and a consistent approach to handle covariates and their overlap with the hidden factors.
+See our papers for more details.
 
