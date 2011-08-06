@@ -172,13 +172,15 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 > plot(precision)
 ```
 
-Note that the weights and factors have 11 components - PEER automatically includes a factor for mean expression.
-If you do not want this behaviour, use
+PEER can automatically include an additional factor (covariate) to account for the mean expression.
+For most use cases, including the mean effect is likely to be a good choice.
+To active mean factors, use
 
 ```R
-> PEER_setAdd_mean(model, FALSE)
+> PEER_setAdd_mean(model, TRUE)
 NULL
 ```
+
 
 ### 3. Including covariates ###
 
