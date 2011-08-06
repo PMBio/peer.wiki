@@ -30,9 +30,14 @@ In some cases it may be helpful to include the switch "--no-multiarch".
 ## Building PEER from scratch ##
 
 PEER is built using the [[CMake | http://www.cmake.org/]] build system. 
+A full build of PEER provides access to the python binding, standalone tool and R interface.
 To build and install PEER from source, first pull it from our git source code repository:
 
 git clone git@github.com:PMBio/peer.git
+
+Alternatively, there are versioned source packages of PEER available for download:
+
+ 
 
 Then create a target directory for the build:
 
@@ -45,7 +50,6 @@ Then go to the build directory and call CMake
 
 `cmake ./..`
 
-Standard compile options include standalone versions of PEER as well as the python interface of PEER.
 Finally, compile and install PEER
 
 `make `
