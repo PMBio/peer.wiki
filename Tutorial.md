@@ -15,7 +15,7 @@ samples, and G is the number of genes. The basic command to apply peer
 to such a matrix given in expression.csv, learning K=10 hidden
 confounders is 
 
-`> peer -f expression.csv -n 10`
+`> peertool -f expression.csv -n 10`
 
 PEER can read comma-separated (.csv) or tab separated (.tab) files, and
 assumes single space separation if the extension is not .csv or .tab. If
@@ -32,13 +32,13 @@ variance of the weights (Alpha.csv, Kx1).
 
 You can change the output directory with the `-o` option, e.g.
 
-`> peer -f expression.csv -n 5 -o peer_k-5`
+`> peertool -f expression.csv -n 5 -o peer_k-5`
 
 If you are not interested in the posterior estimates of all the
 variables, you can suppress their output with switches. For example,
 to only output the residuals, you can use
 
-`> peer -f expression.csv --no_a_out --no_w_out --no_x_out`
+`> peertool -f expression.csv --no_a_out --no_w_out --no_x_out`
 
 The `--no_res_out` switch suppresses the output of residuals.
 
@@ -49,27 +49,27 @@ If there are measured experimental variables that may contribute to
 variability in the data, they can be included in the inference, and
 specified with the `-c` flag. 
 
-`> peer -f expression.csv -c covariates.csv`
+`> peertool -f expression.csv -c covariates.csv`
 
 The covariates file should be in csv or tab format, and have N rows and
 C columns, where N matches the number of samples in the expression file.
 
-By default, PEER includes a covariate for the mean (a vector of ones). 
-If you do not want this behaviour, you can switch it off with the 
-`--keep_mean` flag.
+If desired, PEER can include a covariate for the mean (a vector of ones). 
+Addition of the mean covariate can be controlled via the
+`--add_mean` flag.
 
 ### 4. Inference parameters ###
 
 As default, PEER iterates through updates of every variable 100
 times. To set it to say, 1000, use
 
-`> peer -f expression.csv -i 100`
+`> peertool -f expression.csv -i 100`
 
 PEER finishes if the increase in lower bound on the model evidence
 ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
-`> peer -f expression.csv --bound_tol 0.1  --var_tol 0.00000001 `
+`> peertool -f expression.csv --bound_tol 0.1  --var_tol 0.00000001 `
 
 In general you can keep the bound tolerance fairly high, but should
 keep the variation tolerance quite low compared to the variance of the
@@ -79,7 +79,7 @@ Finally, the prior parameters on the noise and weight precision
 distributions can also be changed. As these are both gamma
 distributed, you can specify the a and b parameters of both:
 
-`> peer -f expression.csv --e_pa 1.0 --e_pb 0.01 --a_pa 10.0 --a_pb 100`
+`> peertool -f expression.csv --e_pa 1.0 --e_pb 0.01 --a_pa 10.0 --a_pb 100`
 
 
 ## R interface ##
