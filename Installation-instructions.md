@@ -15,7 +15,7 @@ PEER depends on a small number of freely downloadable pieces of software.
 * [[SWIG 2.0 or later | http://www.swig.org/]]
 
 
-## Installing the PEER for usage R from a source package ##
+## Installing of PEER for usage with R from a source package ##
 For R users this is likely to be the preferred option.
 We have prepared a public source release of PEER for R. 
 Compilation is natively handled by R and should work without problems for most users. 
