@@ -24,7 +24,7 @@ PEER will soon also be available via CRAN.
 * [[PEER 1.2 (R) source package, | https://github.com/downloads/PMBio/peer/R_peer_source_1.2.tgz]]
 
 To install the PEER R package using one of the above binary packages, simply download the source package for the correct platform, for instance R_peer_source_1.2.tgz, then run `R CMD INSTALL R_peer_source_1.2.tgz`.
-In some cases it may be helpful to include the switch "--no-multiarch".
+In some cases it may be helpful to include the switch "--no-multiarch" (see Troubleshooting section below).
 
 
 ## Building PEER from scratch ##
@@ -96,3 +96,15 @@ By default, peer is not built as an universal binary on OS X. This can be easily
 `...`
 
 check that you have an up-to-date version of Swig (at least 2.0 is required).
+
+* Prebuilt R package. If your receive the error
+
+`Eigen/src/Core/arch/AltiVec/Complex.h: In function ‘Packet Eigen::ei_pset1(const typename Eigen::ei_unpacket_traits<T>::type&) [with Packet = Eigen::Packet2cf]’:
+
+`Eigen/src/Core/arch/AltiVec/Complex.h:71: error: no matching function for call to ‘ei_pload(const float*)’`
+
+`make: *** [array_helper.o] Error 1`
+
+`ERROR: compilation failed for package ‘peer’`
+
+repeat the R CMD INSTALL command with --no-multiarch flag.
