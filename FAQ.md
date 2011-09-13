@@ -1,6 +1,6 @@
 * License of PEER
 
-PEER by Oliver Stegle, Leopold Parts, Matias Piipari is licensed under the Gnu Public License 2.0
+PEER by Oliver Stegle, Leopold Parts, Matias Piipari is licensed under the Gnu Public License 2.0.
 PEER can be freely used by other people as long as the source of PEER is adequately cited. 
 
 * Download and install
@@ -8,8 +8,8 @@ Please see our dedicated [[install and download section | Installation-instructi
 
 * Are the standalone tool, Python and R different implementations?
 
-No, they are different interfaces to the same c++ library. Thanks to [[SWIG|http://www.swig.org/]], we can interface
-to these different alternatives easily. 
+No, they are different interfaces to the same C++ library. Thanks to [[SWIG|http://www.swig.org/]], we can interface
+to the different alternatives. 
 
 * Where can I learn more about the algorithms ? 
 
@@ -22,7 +22,6 @@ The details are described in these article
 * How does PEER compare to other methods?
 
 We compared PEER to a number of alternatives in the primary publications. 
-SVA and ICE are widely used alternative to recover hidden determinants. Unique to PEER is the combination
+PCA, SVA and ICE are widely used alternative to recover hidden determinants. Unique to PEER is the combination
 with prior knowledge and a consistent approach to handle covariates and their overlap with the hidden factors.
 See the two papers above for more details on comparisons with alternative methods.
-
