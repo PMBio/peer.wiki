@@ -24,5 +24,5 @@ The details are described in these article
 We compared PEER to a number of alternatives in the primary publications. 
 SVA and ICE are widely used alternative to recover hidden determinants. Unique to PEER is the combination
 with prior knowledge and a consistent approach to handle covariates and their overlap with the hidden factors.
-See our papers for more details.
+See the two papers above for more details on comparisons with alternative methods.
 
