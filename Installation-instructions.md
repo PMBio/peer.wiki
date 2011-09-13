@@ -103,8 +103,10 @@ check that you have an up-to-date version of Swig (at least 2.0 is required).
 
 `Eigen/src/Core/arch/AltiVec/Complex.h:71: error: no matching function for call to ‘ei_pload(const float*)’`
 
+`...`
+
 `make: *** [array_helper.o] Error 1`
 
 `ERROR: compilation failed for package ‘peer’`
 
-repeat the R CMD INSTALL command with --no-multiarch flag.
+repeat the `R CMD INSTALL` command with "--no-multiarch" flag.
