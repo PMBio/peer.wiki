@@ -32,7 +32,7 @@ variance of the weights (Alpha.csv, Kx1).
 
 You can change the output directory with the `-o` option, e.g.
 
-`> peertool -f expression.csv -n 5 -o peer_k-5`
+`> peertool -f expression.csv -n 5 -o peer_n-5`
 
 If you are not interested in the posterior estimates of all the
 variables, you can suppress their output with switches. For example,
