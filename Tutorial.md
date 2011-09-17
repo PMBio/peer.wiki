@@ -257,7 +257,7 @@ You will need data to analyse - we will use the data from the examples directory
 
 ```Python
 >>> import scipy as SP
->>> expr = SP.loadtxt('examples/expression.csv')
+>>> expr = SP.loadtxt('examples/expression.csv', delimiter=',')
 >>> expr.shape
 (200,100)
 ```
@@ -292,12 +292,16 @@ and perform the inference.
 
 ```Python
 >>> model.update()
-XX 200/100 -- 200/100
         iteration 0/1000
         iteration 1/1000
-...
-        iteration 113/1000
-Converged (var(residuals)) after 113 iterations
+        iteration 2/1000
+        iteration 3/1000
+        iteration 4/1000
+        iteration 5/1000
+        iteration 6/1000
+        iteration 7/1000
+        iteration 8/1000
+Converged (var(residuals)) after 8 iterations
 ```
 
 The result is the model object with posterior distributions of the variables.
@@ -310,13 +314,13 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 ```Python
 >>> factors = model.getX()
 >>> factors.shape
-(200, 11)
+(200, 10)
 >>> weights = model.getW()
 >>> weights.shape
-(100, 11)
+(100, 10)
 >>> precision = model.getAlpha()
 >>> precision.shape
-(11, 1)
+(10, 1)
 >>> residuals = model.getResiduals()
 >>> residuals.shape
 (200, 100)
@@ -365,7 +369,7 @@ ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
 ```Python
->>> model.setBoundTolerance(1)
+>>> model.setTolerance(1)
 >>> model.setVarTolerance(0.1)
 ```
 
