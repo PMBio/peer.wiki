@@ -49,7 +49,7 @@ If there are measured experimental variables that may contribute to
 variability in the data, they can be included in the inference, and
 specified with the `-c` flag. 
 
-`> peertool -f expression.csv -c covariates.csv`
+`> peertool -f expression.csv -c covs.csv`
 
 The covariates file should be in csv or tab format, and have N rows and
 C columns, where N matches the number of samples in the expression file.
