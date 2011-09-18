@@ -20,7 +20,8 @@ confounders is
 PEER can read comma-separated (.csv) or tab separated (.tab) files, and
 assumes single space separation if the extension is not .csv or .tab. If
 the expression data file has a header row, you have to give
-`--has_header` switch on the command line.
+`--has_header` switch on the command line. There is a sample expression file 
+in the directory examples/data.
 
 ### 2. Changing output ###
 
@@ -100,7 +101,7 @@ If there are any errors, please see the [installation page](Installation-instruc
 You will need data to analyse - we will use the data from the examples directory:
 
 ```R
-> expr = read.csv('examples/expression.csv', header=FALSE)
+> expr = read.csv('examples/data/expression.csv', header=FALSE)
 > dim(expr)
  [1] 200 100
 ```
@@ -138,14 +139,16 @@ and perform the inference.
 
 ```R
 > PEER_update(model)
-XX 200/100 -- 200/100
         iteration 0/1000
         iteration 1/1000
         iteration 2/1000
-...
-        iteration 112/1000
-        iteration 113/1000
-Converged (var(residuals)) after 113 iterations
+        iteration 3/1000
+        iteration 4/1000
+        iteration 5/1000
+        iteration 6/1000
+        iteration 7/1000
+        iteration 8/1000
+Converged (var(residuals)) after 8 iterations
 NULL
 ```
 
@@ -159,13 +162,13 @@ precision (inverse variance) of the weights (Kx1 matrix), and the residual datas
 ```R
 > factors = PEER_getX(model)
 > dim(factors)
-[1] 200 11
+[1] 200 10
 > weights = PEER_getW(model)
 > dim(weights)
-[1] 100  11
+[1] 100  10
 > precision = PEER_getAlpha(model)
 > dim(precision)
-[1] 11  1
+[1] 10  1
 > residuals = PEER_getResiduals(model)
 > dim(residuals)
 [1] 200 100
@@ -192,6 +195,7 @@ variability in the data, they can be included in the inference. The C observed c
 to be in a NxC matrix:
 
 ```R
+> covs = read.csv('examples/data/covs.csv',header=FALSE)
 > PEER_setCovariates(model, as.matrix(covs))
 NULL
 ```
@@ -214,7 +218,7 @@ ceases to change, or the variance of the residuals has stabilised. The
 limiting values (tolerances) can be specified as
 
 ```R
-> PEER_setBoundTolerance(model, 1)
+> PEER_setTolerance(model, 1)
 NULL
 > PEER_setVarTolerance(model, 0.1)
 NULL
