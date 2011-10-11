@@ -261,7 +261,7 @@ You will need data to analyse - we will use the data from the examples directory
 
 ```Python
 >>> import scipy as SP
->>> expr = SP.loadtxt('examples/expression.csv', delimiter=',')
+>>> expr = SP.loadtxt('examples/data/expression.csv', delimiter=',')
 >>> expr.shape
 (200,100)
 ```
