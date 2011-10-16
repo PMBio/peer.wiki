@@ -13,6 +13,8 @@ Examples include:
 
     PEER was applied to help account for global sources of variability that reduced the power to find eQTLs in some tissues.
 
+* [[Multiple reference genomes and transcriptomes for Arabidopsis thaliana (Nature, September 2011) | http://www.nature.com/nature/journal/v477/n7365/full/nature10414.html]]
+
 * HapMap 3 (forthcoming)
 
 * Supervised PEER
