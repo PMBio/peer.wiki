@@ -15,7 +15,7 @@ Examples include:
 
 * Plant genomics
 
-[[Multiple reference genomes and transcriptomes for Arabidopsis thaliana (Nature, September 2011) | http://www.nature.com/nature/journal/v477/n7365/full/nature10414.html]]
+    [[Multiple reference genomes and transcriptomes for Arabidopsis thaliana (Nature, September 2011) | http://www.nature.com/nature/journal/v477/n7365/full/nature10414.html]]
 
 * HapMap 3 (forthcoming)
 
