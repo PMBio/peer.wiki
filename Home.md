@@ -11,6 +11,7 @@ The PEER model, inference, and applications are described in
 * [[Joint Genetic Analysis of Gene Expression Data with Inferred Cellular Phenotypes. (PLoS Genetics, January 2011) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1001276 ]]
 
 A protocol paper, describing the use of PEER and this software package is described in
+
 * Using Probabilistic Estimation of Expression Residuals (PEER) to obtain increased power and interpretability of gene expression analyses (Nature Protocols, int press)
 
 and [[several other projects have successfully used PEER | Projects and publications that use PEER]].
