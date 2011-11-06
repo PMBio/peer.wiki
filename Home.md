@@ -12,7 +12,7 @@ The PEER model, inference, and applications are described in
 
 A protocol paper, describing the use of PEER and this software package is described in
 
-* Using Probabilistic Estimation of Expression Residuals (PEER) to obtain increased power and interpretability of gene expression analyses (Nature Protocols, int press)
+* Using Probabilistic Estimation of Expression Residuals (PEER) to obtain increased power and interpretability of gene expression analyses (Nature Protocols, in press)
 
 and [[several other projects have successfully used PEER | Projects and publications that use PEER]].
 
