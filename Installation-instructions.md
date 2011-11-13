@@ -37,7 +37,7 @@ git clone git@github.com:PMBio/peer.git
 
 Alternatively, there are versioned source packages of PEER available for download:
 
-* [[PEER 1.2 full CMake source package, | https://github.com/downloads/PMBio/peer/peer_source_1.2.tar.gz]]
+* [[PEER 1.3 full CMake source package, | https://github.com/downloads/PMBio/peer/peer_source_1.3.tar.gz]]
 
 Then create a target directory for the build:
 
