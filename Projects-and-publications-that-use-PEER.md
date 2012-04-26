@@ -19,7 +19,7 @@ Examples include:
 
 * HapMap 3 
 
-[[Patterns of cis regulatory variation in diverse human populations (PLoS Genetics, April 2012) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1002639 ]]
+    [[Patterns of cis regulatory variation in diverse human populations (PLoS Genetics, April 2012) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1002639 ]]
 
 * Supervised PEER
 
