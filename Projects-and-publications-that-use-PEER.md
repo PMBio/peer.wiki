@@ -17,7 +17,9 @@ Examples include:
 
     [[Multiple reference genomes and transcriptomes for Arabidopsis thaliana (Nature, September 2011) | http://www.nature.com/nature/journal/v477/n7365/full/nature10414.html]]
 
-* HapMap 3 (forthcoming)
+* HapMap 3 
+
+[[Patterns of cis regulatory variation in diverse human populations (PLoS Genetics, April 2012) | http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1002639 ]]
 
 * Supervised PEER
 
