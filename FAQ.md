@@ -25,3 +25,7 @@ We compared PEER to a number of alternatives in the primary publications.
 PCA, SVA and ICE are widely used alternative to recover hidden determinants. Unique to PEER is the combination
 with prior knowledge and a consistent approach to handle covariates and their overlap with the hidden factors.
 See the two papers above for more details on comparisons with alternative methods.
+
+* Can PEER handle large datasets?
+
+The largest test to date was performed by Brent Pedersen from University of Colorado, who ran PEER on 2.1 million features from 194 individuals. PEER took about 27 hours to finish, and used 10 GB memory.
