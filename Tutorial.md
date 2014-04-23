@@ -3,7 +3,6 @@
 Peer can be either used as standalone tool or using one of it's interfaces (currently R and Python).
 Below you can find a brief introduction to either one of these ways to get started with PEER.
 
-[test](http://www.google.de)
 ## Standalone tool ##
 
 ### 1. Basic application ###
