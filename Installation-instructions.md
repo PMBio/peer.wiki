@@ -2,15 +2,15 @@
 
 PEER depends on a small number of freely downloadable pieces of software.
 
-###For R package###
+### For R package ###
 * [[R 2.10 or later | http://cran.r-project.org/]] 
 
-###For Python package###
+### For Python package ###
 * [[Python 2.5 or later | http://www.python.org/]] 
 * [[scipy | http://www.scipy.org/]] 
 * [[numpy | http://numpy.scipy.org/]] 
 
-###For full source package installation###
+### For full source package installation ###
 * [[CMake 2.8 or later | http://www.cmake.org/]]
 * [[SWIG 2.0 or later | http://www.swig.org/]]
 
@@ -57,7 +57,7 @@ Finally, compile and install PEER
 `make install`
 
 
-## Building the R package from the cloned repository##
+## Building the R package from the cloned repository ##
 Although we do not recommend this, PEER can also be built form the cloned full repository. 
 You need to pass an additional argument to CMake: `-DBUILD_R_PACKAGE=1`. The full sequence of build commands needed is then as follows: 
 
