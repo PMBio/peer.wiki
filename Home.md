@@ -1,4 +1,4 @@
-##What is PEER##
+## What is PEER ##
 PEER is a collection of Bayesian approaches to infer hidden determinants and their effects from gene expression profiles using factor analysis methods. Applications of PEER have 
 
 * detected batch effects and experimental confounders
@@ -18,7 +18,7 @@ and [[several other projects have successfully used PEER | Projects and publicat
 
 This project offers an efficient and versatile C++ implementation of the underlying algorithms with user-friendly interfaces to R and python. To get started using PEER, download the source or binary versions, see the [[installation instructions | Installation instructions]], and take a look at the [[getting started tutorial | tutorial]].
 
-##News##
+## News ##
 * 10/10/2011 PEER 1.3 release: improved verbose functions for the R interface and new demo scripts.
 * 06/08/2011 PEER 1.2 release: minor bugfixes and interface additions for R and python interface.
 * 01/08/2011 Extended examples [[online|https://github.com/downloads/PMBio/peer/peer_examples.tar.gz]], showing how to use PEER on yeast eQTL datasets
@@ -26,7 +26,7 @@ This project offers an efficient and versatile C++ implementation of the underly
 * 14/07/2011 PEER 1.0 released: Support for sparse factor analysis with prior information added
 * 01/07/2011 Support for probe-specific measurement uncertainty added
 
-##Links##
+## Links ##
 
 * [[Installation instructions]]
 * [[Getting started & tutorial | tutorial]]
@@ -34,7 +34,7 @@ This project offers an efficient and versatile C++ implementation of the underly
 * [[Projects and publications that use PEER]]
 * [[Contact]]
 
-##Who is behind PEER##
+## Who is behind PEER ##
 
 * Oliver Stegle
 * Matias Piipari
